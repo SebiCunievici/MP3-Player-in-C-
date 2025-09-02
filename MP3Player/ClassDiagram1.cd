@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="MP3Player.MP3Player" Collapsed="true">
+    <Position X="5.25" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>VWCEBDkFACgAAipQAyGSgAAiDAwEACAJEgACQEAQAgA=</HashCode>
+      <FileName>MP3Player.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="_editor" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="MP3Player.Editor">
+    <Position X="7.5" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQAAAAAAAAAAAAAAIAAACEAAAAAAAAAAAEAAAAgAA=</HashCode>
+      <FileName>Editor.cs</FileName>
+      <NewMemberFileName>Song.cs</NewMemberFileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="_songManager" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="MP3Player.SongsManager">
+    <Position X="10.75" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAEAAAAAAAAAAAAAACAABAQAAAAAAAAAA=</HashCode>
+      <FileName>SongsManager.cs</FileName>
+      <NewMemberFileName>Song.cs</NewMemberFileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MP3Player.PlaylistManager" BaseTypeListCollapsed="true">
+    <Position X="9.5" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEQAAAAAAAAAAAAAQAIEAAAACAAAAAAEAAAIAACAAAA=</HashCode>
+      <FileName>PlaylistManager.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.63" />
+  </Class>
+  <Interface Name="MP3Player.SongListeners">
+    <Position X="9.5" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>SongListeners.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

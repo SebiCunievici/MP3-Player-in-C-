@@ -1,0 +1,6 @@
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\SongListeners\bin\Debug\SongListeners.dll
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\SongListeners\bin\Debug\SongListeners.pdb
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\SongListeners\obj\Debug\SongListeners.csproj.AssemblyReference.cache
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\SongListeners\obj\Debug\SongListeners.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\SongListeners\obj\Debug\SongListeners.dll
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\SongListeners\obj\Debug\SongListeners.pdb

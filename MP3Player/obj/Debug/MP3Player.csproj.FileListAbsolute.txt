@@ -1,0 +1,74 @@
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player\MP3Player\bin\Debug\MP3Player.exe.config
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player\MP3Player\bin\Debug\MP3Player.exe
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player\MP3Player\bin\Debug\MP3Player.pdb
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player\MP3Player\obj\Debug\MP3Player.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player\MP3Player\obj\Debug\MP3Player.Properties.Resources.resources
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player\MP3Player\obj\Debug\MP3Player.csproj.GenerateResource.cache
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player\MP3Player\obj\Debug\MP3Player.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player\MP3Player\obj\Debug\MP3Player.exe
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player\MP3Player\obj\Debug\MP3Player.pdb
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player\MP3Player\bin\Debug\Interop.WMPLib.dll
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player\MP3Player\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player\MP3Player\obj\Debug\Interop.WMPLib.dll
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player\MP3Player\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player\MP3Player\obj\Debug\MP3Player.csproj.ResolveComReference.cache
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player\MP3Player\obj\Debug\MP3Player.MP3Player.resources
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player - Copy\MP3Player\bin\Debug\MP3Player.exe.config
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player - Copy\MP3Player\bin\Debug\MP3Player.exe
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player - Copy\MP3Player\bin\Debug\MP3Player.pdb
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player - Copy\MP3Player\bin\Debug\Interop.WMPLib.dll
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player - Copy\MP3Player\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player - Copy\MP3Player\obj\Debug\MP3Player.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player - Copy\MP3Player\obj\Debug\Interop.WMPLib.dll
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player - Copy\MP3Player\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player - Copy\MP3Player\obj\Debug\MP3Player.csproj.ResolveComReference.cache
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player - Copy\MP3Player\obj\Debug\MP3Player.MP3Player.resources
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player - Copy\MP3Player\obj\Debug\MP3Player.Properties.Resources.resources
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player - Copy\MP3Player\obj\Debug\MP3Player.csproj.GenerateResource.cache
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player - Copy\MP3Player\obj\Debug\MP3Player.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player - Copy\MP3Player\obj\Debug\MP3Player.exe
+C:\Users\Administrator\Desktop\Stuff\MP3PLAYER\MP3Player - Copy\MP3Player\obj\Debug\MP3Player.pdb
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\bin\Debug\MP3Player.exe.config
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\bin\Debug\MP3Player.exe
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\bin\Debug\MP3Player.pdb
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\bin\Debug\Interop.WMPLib.dll
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\obj\Debug\MP3Player.csproj.AssemblyReference.cache
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\obj\Debug\Interop.WMPLib.dll
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\obj\Debug\MP3Player.csproj.ResolveComReference.cache
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\obj\Debug\MP3Player.MP3Player.resources
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\obj\Debug\MP3Player.Properties.Resources.resources
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\obj\Debug\MP3Player.csproj.GenerateResource.cache
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\obj\Debug\MP3Player.csproj.CoreCompileInputs.cache
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\obj\Debug\MP3Player.exe
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\obj\Debug\MP3Player.pdb
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\bin\Debug\MP3Player.xml
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\bin\Debug\Editor.dll
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\bin\Debug\PlaylistManager.dll
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\bin\Debug\SongListeners.dll
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\bin\Debug\SongsManager.dll
+C:\Users\pcuni_6o\source\repos\IP\MP3Player\MP3Player\obj\Debug\MP3Player.csproj.Up2Date
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\bin\Debug\MP3Player.exe.config
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\bin\Debug\MP3Player.xml
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\bin\Debug\MP3Player.exe
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\bin\Debug\MP3Player.pdb
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\bin\Debug\Editor.dll
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\bin\Debug\PlaylistManager.dll
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\bin\Debug\SongsManager.dll
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\bin\Debug\Editor.pdb
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\bin\Debug\PlaylistManager.pdb
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\bin\Debug\SongsManager.pdb
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\bin\Debug\Interop.WMPLib.dll
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\obj\Debug\MP3Player.csproj.AssemblyReference.cache
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\obj\Debug\Interop.WMPLib.dll
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\obj\Debug\MP3Player.csproj.ResolveComReference.cache
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\obj\Debug\MP3Player.MP3Player.resources
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\obj\Debug\MP3Player.Properties.Resources.resources
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\obj\Debug\MP3Player.csproj.GenerateResource.cache
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\obj\Debug\MP3Player.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\obj\Debug\MP3Player.csproj.Up2Date
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\obj\Debug\MP3Player.exe
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\MP3Player\obj\Debug\MP3Player.pdb

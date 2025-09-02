@@ -1,0 +1,11 @@
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\PlaylistManager\bin\Debug\PlaylistManager.dll
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\PlaylistManager\bin\Debug\PlaylistManager.pdb
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\PlaylistManager\bin\Debug\SongListeners.dll
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\PlaylistManager\bin\Debug\SongListeners.pdb
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\PlaylistManager\obj\Debug\PlaylistManager.csproj.AssemblyReference.cache
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\PlaylistManager\obj\Debug\PlaylistManager.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\PlaylistManager\obj\Debug\Playlist.5FC95B8E.Up2Date
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\PlaylistManager\obj\Debug\PlaylistManager.dll
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\PlaylistManager\obj\Debug\PlaylistManager.pdb
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\PlaylistManager\obj\Debug\Interop.WMPLib.dll
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\PlaylistManager\obj\Debug\PlaylistManager.csproj.ResolveComReference.cache

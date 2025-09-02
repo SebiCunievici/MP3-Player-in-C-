@@ -1,0 +1,9 @@
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\SongsManager\bin\Debug\SongsManager.dll
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\SongsManager\bin\Debug\SongsManager.pdb
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\SongsManager\bin\Debug\SongListeners.dll
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\SongsManager\bin\Debug\SongListeners.pdb
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\SongsManager\obj\Debug\SongsManager.csproj.AssemblyReference.cache
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\SongsManager\obj\Debug\SongsManager.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\SongsManager\obj\Debug\SongsMan.D1A575CA.Up2Date
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\SongsManager\obj\Debug\SongsManager.dll
+C:\Users\Administrator\Downloads\SEBI_MP3\MP3Player\SongsManager\obj\Debug\SongsManager.pdb
